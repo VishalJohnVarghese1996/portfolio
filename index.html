@@ -4,22 +4,33 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vishal John Varghese</title>
-<meta name="claude:search" content="A personal portfolio website for a backend software engineer. It shows a career drawn as a network route with hops, key impact numbers, work experience, a featured AI project with its architecture, skills, education and contact links. Cobalt and white engineering-datasheet look; also called a developer portfolio, personal site or online resume.">
+<meta name="claude:search" content="A personal portfolio website for a backend software engineer. It opens with a photo, an impact headline and a clickable career route drawn as network hops, then key numbers that count up, work experience, a featured AI project with a stepped screenshot demo, skills, education and contact links. Cobalt and white engineering look; also called a developer portfolio, personal site or online resume.">
+<meta name="description" content="Backend engineer in Bengaluru building Python services, REST APIs and Kubernetes workloads behind Citrix NetScaler Console, used by 10,000+ enterprise deployments.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vishal John Varghese · Backend Engineer">
+<meta property="og:description" content="Backend systems behind Citrix NetScaler Console (10,000+ enterprise deployments), plus an AI network-troubleshooting copilot. Python, REST APIs, Kubernetes, networking.">
+<meta property="og:url" content="https://vishaljohnvarghese1996.github.io/portfolio/">
+<meta property="og:image" content="https://vishaljohnvarghese1996.github.io/portfolio/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://vishaljohnvarghese1996.github.io/portfolio/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231240e0'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-weight='700' font-size='30' fill='white' text-anchor='middle'%3EVJ%3C/text%3E%3Ccircle cx='51' cy='13' r='5' fill='%23ff5a36'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0b0f1a,#e9edfb);--soft:light-dark(#4a5368,#a9b2cc);--pale:light-dark(#eef2ff,#121831);--line:light-dark(#d7def5,#232b4a);--cob:#1240e0;--cobd:light-dark(#0d32b8,#1a3fc4);--acc:#ff5a36}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0b0f1a,#e9edfb);--soft:light-dark(#4a5368,#a9b2cc);--pale:light-dark(#eef2ff,#121831);--line:light-dark(#d7def5,#232b4a);--num:light-dark(#1240e0,#7d9bff);--cob:#1240e0;--acc:#ff5a36}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;margin:0}
+h1,h2,h3,.sg{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;margin:0}
 h2{font-size:clamp(30px,4vw,44px);font-weight:700}
 a{color:inherit}
 .band{padding-block:clamp(36px,5vw,80px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:10px;font-weight:600;text-decoration:none;border:2px solid currentColor}
-.btn:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:10px;font-weight:600;text-decoration:none;border:2px solid currentColor;cursor:pointer;background:none;color:inherit;font:600 16px Inter,sans-serif}
+.btn:focus-visible,a:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -27,189 +38,180 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 
 <style>
 nav{position:sticky;top:0;z-index:5;background:var(--cob);color:#fff;border-bottom:1px solid rgba(255,255,255,.15)}
-nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);max-width:none}
+nav .in{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px)}
 nav b{font-family:"Space Grotesk",Inter,sans-serif;font-size:18px;margin-right:auto;white-space:nowrap}
 nav .links{display:flex;gap:18px;overflow-x:auto}
 nav .links a{text-decoration:none;opacity:.85;white-space:nowrap;padding-block:10px}
 nav .links a:hover{opacity:1;text-decoration:underline}
-@media(max-width:640px){nav .links a:nth-child(n+4){display:none}}
+@media(max-width:640px){nav .links a:nth-child(n+3){display:none}}
+@media(max-width:460px){nav b{font-size:16px}nav .links a:nth-child(n+2){display:none}}
 </style>
-<nav><div class="wrap"><b>Vishal John Varghese</b><div class="links"><a href="#work">Experience</a><a href="#project">Project</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a></div></div></nav>
+<nav><div class="in"><b>Vishal John Varghese</b><div class="links"><a href="#project">AI copilot</a><a href="#work">Experience</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a></div></div></nav>
 
 <style>
-.hero{background:var(--cob);color:#fff}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
-.hero h1{font-size:clamp(40px,6vw,64px);font-weight:700}
-.hero .role{font-family:"Space Grotesk",Inter,sans-serif;font-size:clamp(20px,2.4vw,26px);font-weight:500;margin:14px 0 18px;color:#cfd9ff}
-.hero p{max-width:54ch;color:#e4e9ff;margin:0 0 24px}
-.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
-.hero .cta .main{background:#fff;color:var(--cob);border-color:#fff}
-.hero .status{display:inline-flex;align-items:center;gap:8px;margin-bottom:18px;padding:6px 12px;border-radius:99px;background:rgba(255,255,255,.12);font-size:14px}
-.hero .status i{width:9px;height:9px;border-radius:50%;background:#5cf2a0;display:block}
+.hero{background:var(--cob);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:56px 56px;pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.who{display:flex;align-items:center;gap:16px;margin-bottom:22px}
+.who img{width:84px;height:84px;border-radius:50%;border:4px solid #fff;object-fit:cover;flex:none;box-shadow:0 10px 24px rgba(3,14,70,.35)}
+.who b{display:block;font-family:"Space Grotesk",Inter,sans-serif;font-size:20px}
+.who span{display:flex;align-items:center;gap:8px;font-size:14px;color:#cfd9ff}
+.who i{width:9px;height:9px;border-radius:50%;background:#5cf2a0;display:block;flex:none}
+.hero h1{font-size:clamp(36px,5vw,56px);font-weight:700}
+.hero p{max-width:54ch;color:#e4e9ff;margin:18px 0 26px;font-size:17px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.cta .main{background:#fff;color:var(--cob);border-color:#fff}
+.map{background:#0b2fa8;border-radius:22px;padding:10px;box-shadow:0 24px 60px rgba(3,14,70,.4)}
 .route{width:100%;height:auto;display:block}
-@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hop{cursor:pointer;outline:none}
+.hop .dev{transition:transform .2s}
+.hop:hover .dev,.hop:focus-visible .dev,.hop.on .dev{transform:translateY(-4px)}
+.hop.on .ring{opacity:1}
+.ring{opacity:0;transition:opacity .2s}
+.hopinfo{margin:10px 6px 6px;min-height:86px;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.1);font-size:15px;color:#e4e9ff}
+.hopinfo b{display:block;font-family:"Space Grotesk",Inter,sans-serif;font-size:18px;color:#fff;margin-bottom:2px}
+.hint{font-size:13px;color:#b9c7f5;margin:0 6px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <header class="hero band">
   <div class="wrap">
     <div>
-      <span class="status"><i></i>Open to backend engineering roles · Bengaluru</span>
-      <h1>Vishal John Varghese</h1>
-      <div class="role">Backend engineer · Python, distributed systems, networking</div>
-      <p>I build the services underneath products: REST APIs, platform components and Kubernetes workloads that keep enterprise networks running. For the last four-plus years I've worked on Citrix NetScaler Console, a platform used by 10,000+ enterprise deployments.</p>
+      <div class="who">
+        <img src="photo.jpg" alt="Vishal John Varghese" width="84" height="84">
+        <div><b>Vishal John Varghese</b><span><i></i>Backend engineer · Bengaluru · open to new roles</span></div>
+      </div>
+      <h1>I build the backend systems 10,000+ enterprise networks run on.</h1>
+      <p>Five-plus years building Python services, REST APIs and Kubernetes workloads, most recently on Citrix NetScaler Console. Lately I've been building AI tools that troubleshoot networks the way engineers do.</p>
       <div class="cta">
-        <a class="btn main" href="#project">See my AI copilot</a>
+        <a class="btn main" href="#project">Watch my AI copilot</a>
+        <a class="btn" href="Vishal_John_Varghese_Resume.pdf" download>Download resume</a>
         <a class="btn" href="https://www.linkedin.com/in/vishaljohnvarghese">LinkedIn</a>
         <a class="btn" href="https://github.com/VishalJohnVarghese1996">GitHub</a>
       </div>
     </div>
-    <svg class="route" viewBox="0 0 640 460" role="img" aria-label="Career drawn as a network route: Model Engineering College Kochi 2014, EY 2018, Dexlock 2019, BITS Pilani 2020, Citrix 2022, next hop 2027">
-      <defs>
-        <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a5cff"/><stop offset="1" stop-color="#0b2fa8"/></linearGradient>
-        <linearGradient id="dev" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe6ff"/></linearGradient>
-      </defs>
-      <rect x="8" y="8" width="624" height="444" rx="22" fill="url(#g1)"/>
-      <g stroke="#ffffff" stroke-opacity=".08">
-        <path d="M8 100H632M8 190H632M8 280H632M8 370H632M110 8V452M230 8V452M350 8V452M470 8V452M590 8V452"/>
-      </g>
-      <path id="trk" d="M70 380 C 140 380, 150 300, 200 290 S 270 220, 320 230 S 400 300, 440 250 S 470 140, 540 120" fill="none" stroke="#9fb6ff" stroke-width="5" stroke-linecap="round"/>
-      <path d="M540 120 C 575 110, 590 80, 600 60" fill="none" stroke="#ff5a36" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/>
-      <circle r="8" fill="#ff5a36"><animateMotion dur="7s" repeatCount="indefinite" rotate="auto"><mpath href="#trk"/></animateMotion></circle>
-      <g font-family="Space Grotesk, sans-serif" fill="#ffffff">
-        <g transform="translate(70 380)">
-          <ellipse cx="0" cy="22" rx="30" ry="6" fill="#061a66" opacity=".5"/>
-          <rect x="-26" y="-14" width="52" height="30" rx="7" fill="url(#dev)"/><rect x="-26" y="10" width="52" height="6" rx="3" fill="#b9c7f5"/>
-          <circle cx="-14" cy="-2" r="3" fill="#1240e0"/><circle cx="-4" cy="-2" r="3" fill="#1240e0"/>
-          <text x="-30" y="-26" font-size="15" font-weight="700">2014 · B.E. CS</text>
-          <text x="-30" y="48" font-size="13" fill="#cfd9ff">Model Engineering College</text>
-        </g>
-        <g transform="translate(200 290)">
-          <ellipse cx="0" cy="22" rx="30" ry="6" fill="#061a66" opacity=".5"/>
-          <rect x="-26" y="-14" width="52" height="30" rx="7" fill="url(#dev)"/><rect x="-26" y="10" width="52" height="6" rx="3" fill="#b9c7f5"/>
-          <circle cx="-14" cy="-2" r="3" fill="#1240e0"/><circle cx="-4" cy="-2" r="3" fill="#1240e0"/>
-          <text x="-34" y="48" font-size="15" font-weight="700">2018 · EY</text>
-          <text x="-34" y="66" font-size="13" fill="#cfd9ff">Data Analyst</text>
-        </g>
-        <g transform="translate(320 230)">
-          <ellipse cx="0" cy="22" rx="30" ry="6" fill="#061a66" opacity=".5"/>
-          <rect x="-26" y="-14" width="52" height="30" rx="7" fill="url(#dev)"/><rect x="-26" y="10" width="52" height="6" rx="3" fill="#b9c7f5"/>
-          <circle cx="-14" cy="-2" r="3" fill="#1240e0"/><circle cx="-4" cy="-2" r="3" fill="#1240e0"/><circle cx="6" cy="-2" r="3" fill="#5cf2a0"/>
-          <text x="-40" y="-28" font-size="15" font-weight="700">2019 · Dexlock</text>
-          <text x="-40" y="-46" font-size="13" fill="#cfd9ff">Java backend</text>
-        </g>
-        <g transform="translate(440 250)">
-          <ellipse cx="0" cy="22" rx="30" ry="6" fill="#061a66" opacity=".5"/>
-          <rect x="-26" y="-14" width="52" height="30" rx="7" fill="url(#dev)"/><rect x="-26" y="10" width="52" height="6" rx="3" fill="#b9c7f5"/>
-          <circle cx="-14" cy="-2" r="3" fill="#1240e0"/><circle cx="-4" cy="-2" r="3" fill="#1240e0"/>
-          <text x="-44" y="48" font-size="15" font-weight="700">2020 · BITS Pilani</text>
-          <text x="-44" y="66" font-size="13" fill="#cfd9ff">M.E. Computer Science</text>
-        </g>
-        <g transform="translate(540 120)">
-          <ellipse cx="0" cy="26" rx="38" ry="7" fill="#061a66" opacity=".5"/>
-          <rect x="-34" y="-18" width="68" height="38" rx="8" fill="url(#dev)"/><rect x="-34" y="12" width="68" height="8" rx="4" fill="#b9c7f5"/>
-          <circle cx="-20" cy="-3" r="3.5" fill="#1240e0"/><circle cx="-8" cy="-3" r="3.5" fill="#1240e0"/><circle cx="4" cy="-3" r="3.5" fill="#5cf2a0"/><circle cx="16" cy="-3" r="3.5" fill="#5cf2a0"/>
-          <text x="-46" y="-30" font-size="15" font-weight="700" text-anchor="end">2022 · Citrix</text>
-          <text x="-46" y="-12" font-size="13" fill="#cfd9ff" text-anchor="end">NetScaler Console</text>
-        </g>
-        <text x="604" y="48" font-size="14" font-weight="600" fill="#ffb4a3" text-anchor="end">next hop · 2027</text>
-        <text x="32" y="46" font-size="14" fill="#cfd9ff">$ traceroute vishal</text>
-      </g>
-    </svg>
+    <div class="map">
+      <svg class="route" viewBox="0 0 640 430" role="group" aria-label="Career route: tap a stop to see details">
+        <defs>
+          <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a5cff"/><stop offset="1" stop-color="#0b2fa8"/></linearGradient>
+          <linearGradient id="dv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe6ff"/></linearGradient>
+        </defs>
+        <rect width="640" height="430" rx="16" fill="url(#g1)"/>
+        <path id="trk" d="M70 360 C 140 360, 150 280, 200 270 S 270 200, 320 210 S 400 280, 440 230 S 470 120, 540 100" fill="none" stroke="#9fb6ff" stroke-width="5" stroke-linecap="round"/>
+        <path d="M540 100 C 575 90, 590 60, 600 40" fill="none" stroke="#ff5a36" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/>
+        <circle r="8" fill="#ff5a36"><animateMotion dur="7s" repeatCount="indefinite"><mpath href="#trk"/></animateMotion></circle>
+        <text x="24" y="34" font-family="Space Grotesk, sans-serif" font-size="14" fill="#cfd9ff">$ traceroute vishal</text>
+        <text x="604" y="30" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="600" fill="#ffb4a3" text-anchor="end">next hop · 2027</text>
+        <g id="hops" font-family="Space Grotesk, sans-serif" fill="#fff"></g>
+      </svg>
+      <div class="hopinfo" id="hopinfo" aria-live="polite"></div>
+      <p class="hint">Tap any stop on the route</p>
+    </div>
   </div>
 </header>
 
 <style>
 .nums{background:var(--pale)}
 .nums .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,3vw,40px)}
-.nums b{display:block;font-family:"Space Grotesk",Inter,sans-serif;font-size:clamp(34px,4.6vw,54px);line-height:1;color:var(--cob)}
-:root[data-theme=dark] .nums b{color:#7d9bff}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .nums b{color:#7d9bff}}
+.nums b{display:block;font-family:"Space Grotesk",Inter,sans-serif;font-size:clamp(34px,4.6vw,54px);line-height:1;color:var(--num);font-variant-numeric:tabular-nums}
 .nums span{display:block;margin-top:8px;color:var(--soft);font-size:15px}
 @media(max-width:760px){.nums .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <section class="nums band" aria-label="Impact in numbers">
   <div class="wrap">
-    <div><b>10,000+</b><span>enterprise deployments run the NetScaler Console platform I build on</span></div>
-    <div><b>30%</b><span>faster API response times from optimized request flows and caching</span></div>
-    <div><b>&lt;30 min</b><span>for complex analytical queries that used to take days, after query-engine optimizations at Dexlock</span></div>
-    <div><b>30+</b><span>high-severity dependency vulnerabilities resolved</span></div>
+    <div><b data-n="10000" data-f="+">10,000+</b><span>enterprise deployments run the NetScaler Console platform I build on</span></div>
+    <div><b data-n="30" data-f="%">30%</b><span>faster API response times from optimized request flows and caching</span></div>
+    <div><b>&lt;30 min</b><span>for analytical queries that used to take days, after query-engine work at Dexlock</span></div>
+    <div><b data-n="30" data-f="+">30+</b><span>high-severity dependency vulnerabilities resolved</span></div>
   </div>
 </section>
 
 <style>
-#work .wrap>h2{margin-bottom:8px}
-#work .lead{color:var(--soft);margin:0 0 32px;max-width:60ch}
+#project{background:#0b0f1a;color:#fff}
+#project .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
+#project h2{margin-bottom:16px}
+#project .kick{color:#ffb4a3;font-weight:600;margin-bottom:10px}
+#project p{color:#c9d1ea;margin:0 0 16px}
+#project ul{margin:0 0 24px;padding-left:20px;color:#c9d1ea;display:grid;gap:8px}
+#project li::marker{color:var(--acc)}
+#project .cta .main{background:#fff;color:#0b0f1a;border-color:#fff}
+.player{background:#1a2036;border-radius:16px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.45);border:1px solid #2a3150}
+.bar{display:flex;align-items:center;gap:7px;padding:10px 14px;background:#232a45;font-size:13px;color:#9aa4c4}
+.bar i{width:11px;height:11px;border-radius:50%;background:#3a4366;display:block}
+.bar span{margin-left:8px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.reel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.reel::-webkit-scrollbar{display:none}
+.reel figure{flex:0 0 100%;margin:0;scroll-snap-align:start}
+.reel img{display:block;width:100%;height:auto;aspect-ratio:1200/646}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:12px}
+.steps button{min-height:44px;border:0;border-radius:10px;background:#232a45;color:#c9d1ea;font:500 14px Inter,sans-serif;cursor:pointer;padding:6px 8px;position:relative;overflow:hidden;text-align:left}
+.steps button b{display:block;font-family:"Space Grotesk",Inter,sans-serif;color:#fff;font-size:15px}
+.steps button.on{background:#2f3a66}
+.steps button.on::after{content:"";position:absolute;left:0;bottom:0;height:3px;background:var(--acc);animation:fill 3.6s linear forwards}
+@keyframes fill{from{width:0}to{width:100%}}
+.cap{padding:0 14px 14px;font-size:14px;color:#9aa4c4}
+@media(max-width:900px){#project .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="project" class="band">
+  <div class="wrap">
+    <div>
+      <div class="kick">Featured project</div>
+      <h2>AI Network Troubleshooting Copilot</h2>
+      <p>Paste the logs, configs or <code>curl</code>/<code>dig</code>/<code>openssl</code> output from a broken service. The copilot classifies the failure, pulls out the facts that matter and ranks the fixes to try first, then answers follow-up questions. Every incident keeps its own history, so you can come back to it.</p>
+      <ul>
+        <li>Llama 3.3 70B on Cloudflare Workers AI, run as a three-step Cloudflare Workflow with retries on each step</li>
+        <li>Structured prompts with JSON-mode output, validated against a schema before it's accepted</li>
+        <li>Diagnosis exposed as a tool the chat agent calls; responses stream to a React UI over WebSockets</li>
+        <li>One Durable Object per incident stores chat and findings in SQLite; unit tests cover validation and streaming</li>
+      </ul>
+      <div class="cta">
+        <a class="btn main" href="https://cf-ai-network-troubleshooting-copilot.vishaljohnvarghese-mec.workers.dev">Try the live demo</a>
+        <a class="btn" href="https://github.com/VishalJohnVarghese1996/cf_ai_network_troubleshooting_copilot">View the code</a>
+      </div>
+    </div>
+    <div class="player" aria-label="Screenshots of the copilot diagnosing an expired TLS certificate">
+      <div class="bar"><i></i><i></i><i></i><span>cf-ai-network-troubleshooting-copilot.workers.dev</span></div>
+      <div class="reel" id="reel">
+        <figure><img src="demo1.webp" alt="Pasting curl -v output showing an expired TLS certificate" loading="lazy"></figure>
+        <figure><img src="demo2.webp" alt="Workflow has classified the issue as TLS / Certificates and is extracting facts" loading="lazy"></figure>
+        <figure><img src="demo3.webp" alt="Workflow ranking fixes" loading="lazy"></figure>
+        <figure><img src="demo4.webp" alt="Final diagnosis with root cause and ranked fixes, findings panel on the right" loading="lazy"></figure>
+      </div>
+      <div class="steps" id="steps">
+        <button type="button" class="on"><b>Paste</b>curl -v output</button>
+        <button type="button"><b>Classify</b>TLS / certificates</button>
+        <button type="button"><b>Extract</b>Key facts, rank fixes</button>
+        <button type="button"><b>Diagnose</b>Root cause + fixes</button>
+      </div>
+      <div class="cap">A real run on the live demo: an expired certificate diagnosed in under a minute.</div>
+    </div>
+  </div>
+</section>
+
+<style>
+#work .lead{color:var(--soft);margin:8px 0 32px;max-width:60ch}
 .job{display:grid;grid-template-columns:220px minmax(0,1fr);gap:clamp(16px,3vw,48px);padding-block:28px;border-top:2px solid var(--ink)}
 .job h3{font-size:24px}
 .job .when{color:var(--soft);margin-top:8px;font-size:15px}
 .job .tag{display:inline-block;margin-top:12px;padding:3px 10px;border-radius:6px;background:var(--pale);font-size:14px;font-weight:600}
 .job ul{margin:0;padding-left:20px;display:grid;gap:8px}
 .job li::marker{color:var(--acc)}
-.job .stack{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+.job .chips{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
 .chip{padding:4px 10px;border:1px solid var(--line);border-radius:99px;font-size:14px;color:var(--soft)}
 @media(max-width:700px){.job{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="work" class="band">
   <div class="wrap">
     <h2>Where I've worked</h2>
-    <p class="lead">Six years across a consultancy, a product startup and a global networking platform, moving from data to backend services to large-scale infrastructure.</p>
+    <p class="lead">From data analysis to backend services to large-scale networking infrastructure, across a consultancy, a product startup and a global platform.</p>
     <div id="jobs"></div>
-  </div>
-</section>
-
-<style>
-#project{background:var(--cob);color:#fff}
-#project .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
-#project h2{margin-bottom:16px}
-#project p{color:#e4e9ff;margin:0 0 16px}
-#project ul{margin:0 0 24px;padding-left:20px;color:#e4e9ff;display:grid;gap:8px}
-#project li::marker{color:#ffb4a3}
-#project .cta{display:flex;flex-wrap:wrap;gap:12px}
-#project .cta .main{background:#fff;color:var(--cob);border-color:#fff}
-.flow{background:#0b2fa8;border-radius:18px;padding:clamp(18px,3vw,28px);display:grid;gap:12px}
-.flow .in,.flow .out{padding:14px 16px;border-radius:12px;background:rgba(255,255,255,.1);font-size:15px}
-.flow .in b,.flow .out b{display:block;font-family:"Space Grotesk",Inter,sans-serif;font-size:17px;margin-bottom:2px}
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.step{background:#fff;color:#0b0f1a;border-radius:12px;padding:14px}
-.step b{font-family:"Space Grotesk",Inter,sans-serif;font-size:18px;display:block}
-.step span{font-size:14px;color:#4a5368}
-.arrow{text-align:center;color:#9fb6ff;font-size:14px}
-@media(max-width:860px){#project .wrap{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section id="project" class="band">
-  <div class="wrap">
-    <div>
-      <h2>AI Network Troubleshooting Copilot</h2>
-      <p>Paste the logs, configs or <code>curl</code>/<code>dig</code>/<code>openssl</code> output from a broken service, and the copilot tells you what kind of failure it is, which facts matter and which fixes to try first. It's built entirely on Cloudflare, and every incident keeps its own chat history and findings so you can come back to it.</p>
-      <ul>
-        <li>Llama 3.3 70B on Workers AI, run as a three-step Cloudflare Workflow with retries on each step</li>
-        <li>Structured prompts with JSON-mode output, validated against a schema before it's accepted</li>
-        <li>Diagnosis exposed as a tool the chat agent calls; responses stream to a React UI over WebSockets</li>
-        <li>One Durable Object per incident stores chat and findings in SQLite; unit tests cover output validation and streaming</li>
-      </ul>
-      <div class="cta">
-        <a class="btn main" href="https://cf-ai-network-troubleshooting-copilot.vishaljohnvarghese-mec.workers.dev">Open the live demo</a>
-        <a class="btn" href="https://github.com/VishalJohnVarghese1996/cf_ai_network_troubleshooting_copilot">View the code</a>
-      </div>
-    </div>
-    <div class="flow" aria-label="How the copilot works">
-      <div class="in"><b>Incident in</b>Expired TLS certificate, DNSSEC SERVFAIL, load balancer 502s…</div>
-      <div class="arrow">↓ Cloudflare Workflow</div>
-      <div class="steps">
-        <div class="step"><b>Classify</b><span>TLS, DNS, HTTP, load balancer, CDN, WAF, BGP…</span></div>
-        <div class="step"><b>Extract</b><span>The key facts from the evidence</span></div>
-        <div class="step"><b>Rank fixes</b><span>Ordered fixes with reasoning</span></div>
-      </div>
-      <div class="arrow">↓ Durable Object per incident</div>
-      <div class="out"><b>Findings + chat</b>Ask follow-ups like “what command should I run first for fix 2?”</div>
-    </div>
   </div>
 </section>
 
 <style>
 #skills h2{margin-bottom:28px}
 .sk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.5vw,32px)}
-.sk div{border-top:4px solid var(--cob);padding-top:14px}
+.sk>div{border-top:4px solid var(--cob);padding-top:14px}
 .sk h3{font-size:20px;margin-bottom:12px}
 .sk p{margin:0;display:flex;flex-wrap:wrap;gap:8px}
 @media(max-width:900px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -252,22 +254,22 @@ nav .links a:hover{opacity:1;text-decoration:underline}
 </section>
 
 <style>
-footer{background:#0b0f1a;color:#fff}
+footer{background:var(--cob);color:#fff}
 footer .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:end}
-footer h2{color:#fff}
-footer p{color:#b8c1dc;margin:14px 0 0;max-width:52ch}
-footer .ct{display:grid;gap:12px}
-footer .ct a{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid #2a3150;text-decoration:none;font-weight:500}
-footer .ct a span{color:#9fb6ff;overflow-wrap:anywhere;text-align:right}
+footer p{color:#dbe3ff;margin:14px 0 22px;max-width:52ch}
+footer .ct a{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.25);text-decoration:none;font-weight:500}
+footer .ct a span{color:#cfd9ff;overflow-wrap:anywhere;text-align:right}
 footer .ct a:hover span{color:#fff}
-footer small{display:block;margin-top:40px;color:#7a84a3;font-size:13px}
+footer small{display:block;margin-top:40px;color:#b9c7f5;font-size:13px}
+footer .cta .main{background:#fff;color:var(--cob);border-color:#fff}
 @media(max-width:760px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <footer id="contact" class="band">
   <div class="wrap">
     <div>
       <h2>Let's build something reliable</h2>
-      <p>I'm looking for backend and platform engineering roles in Bengaluru, working on APIs, distributed systems or AI-powered products. The quickest way to reach me is email or LinkedIn.</p>
+      <p>I'm looking for backend and platform engineering roles in Bengaluru, on APIs, distributed systems or AI-powered products. Email or LinkedIn is the quickest way to reach me.</p>
+      <div class="cta"><a class="btn main" href="Vishal_John_Varghese_Resume.pdf" download>Download resume</a></div>
     </div>
     <div class="ct">
       <a href="mailto:vishaljohnvarghese.mec@gmail.com">Email <span>vishaljohnvarghese.mec@gmail.com</span></a>
@@ -280,6 +282,52 @@ footer small{display:block;margin-top:40px;color:#7a84a3;font-size:13px}
 
 <script>
 {
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* career hops */
+const hops=[
+ {x:70,y:360,yr:"2014",t:"B.E. CS",sub:"Model Engineering College",lx:-30,ly:-26,sx:-30,sy:48,info:"<b>Model Engineering College, Kochi · 2014–2018</b>B.E. in Computer Science (CGPA 8.11). College football captain and inter-college winner."},
+ {x:200,y:270,yr:"2018",t:"EY",sub:"Data Analyst",lx:-34,ly:48,sx:-34,sy:66,info:"<b>EY · Data Analyst · Aug 2018 – Jan 2019</b>First role after graduation, working with data before moving into software engineering."},
+ {x:320,y:210,yr:"2019",t:"Dexlock",sub:"Java backend",lx:-40,ly:-28,sx:-40,sy:-46,info:"<b>Dexlock · Software Engineer · 2019–2020</b>Java backend for a distributed analytics platform handling 100M+ records; cut complex queries from days to under 30 minutes. Climber Award, best performer."},
+ {x:440,y:230,yr:"2020",t:"BITS Pilani",sub:"M.E. Computer Science",lx:-44,ly:48,sx:-44,sy:66,info:"<b>BITS Pilani · 2020–2022</b>M.E. in Computer Science (CGPA 8.7), alongside the move into systems and infrastructure work."},
+ {x:540,y:100,yr:"2022",t:"Citrix",sub:"NetScaler Console",lx:-48,ly:-30,sx:-48,sy:-12,end:true,big:true,info:"<b>Citrix · Software Engineer 2 · 2022–present</b>Python services, REST APIs and Kubernetes components for NetScaler Console, used by 10,000+ enterprise deployments. 30% faster APIs; 30+ high-severity vulnerabilities fixed."}
+];
+const g=document.getElementById("hops"), info=document.getElementById("hopinfo");
+g.innerHTML=hops.map((h,i)=>{const w=h.big?68:52,ht=h.big?38:30,a=h.end?' text-anchor="end"':'';
+ return `<g class="hop" data-i="${i}" tabindex="0" role="button" aria-label="${esc(h.yr+' '+h.t)}" transform="translate(${h.x} ${h.y})">
+ <circle class="ring" r="${w/2+14}" fill="none" stroke="#ff5a36" stroke-width="3"/>
+ <ellipse cx="0" cy="${ht/2+8}" rx="${w/2+4}" ry="6" fill="#061a66" opacity=".5"/>
+ <g class="dev"><rect x="${-w/2}" y="${-ht/2}" width="${w}" height="${ht}" rx="7" fill="url(#dv)"/><rect x="${-w/2}" y="${ht/2-6}" width="${w}" height="6" rx="3" fill="#b9c7f5"/>
+ <circle cx="${-w/2+12}" cy="-2" r="3" fill="#1240e0"/><circle cx="${-w/2+22}" cy="-2" r="3" fill="#1240e0"/><circle cx="${-w/2+32}" cy="-2" r="3" fill="#5cf2a0"/></g>
+ <text x="${h.lx}" y="${h.ly}" font-size="15" font-weight="700"${a}>${esc(h.yr+' · '+h.t)}</text>
+ <text x="${h.sx}" y="${h.sy}" font-size="13" fill="#cfd9ff"${a}>${esc(h.sub)}</text></g>`}).join("");
+const pick=i=>{g.querySelectorAll(".hop").forEach(e=>e.classList.toggle("on",+e.dataset.i===i));info.innerHTML=hops[i].info};
+g.addEventListener("click",e=>{const h=e.target.closest(".hop");if(h)pick(+h.dataset.i)});
+g.addEventListener("keydown",e=>{const h=e.target.closest(".hop");if(h&&(e.key==="Enter"||e.key===" ")){e.preventDefault();pick(+h.dataset.i)}});
+pick(4);
+if(reduce)document.querySelectorAll("animateMotion").forEach(a=>a.remove());
+
+/* count-up numbers */
+const nums=[...document.querySelectorAll(".nums b[data-n]")];
+const fmt=(v,f)=>v.toLocaleString("en-US")+f;
+const run=el=>{const n=+el.dataset.n,f=el.dataset.f,t0=performance.now(),d=1200;
+ const step=t=>{const k=Math.min(1,(t-t0)/d),e=1-(1-k)**3;el.textContent=fmt(Math.round(n*e),f);if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+if(!reduce&&"IntersectionObserver" in window){const numObs=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){run(x.target);numObs.unobserve(x.target)}}),{threshold:.6});nums.forEach(n=>numObs.observe(n))}
+
+/* demo reel */
+const reel=document.getElementById("reel"),btns=[...document.querySelectorAll("#steps button")];
+let cur=0,timer=null;
+const show=(i,user)=>{cur=(i+4)%4;reel.scrollTo({left:reel.clientWidth*cur,behavior:reduce?"auto":"smooth"});
+ btns.forEach((b,j)=>{b.classList.remove("on");if(j===cur){void b.offsetWidth;b.classList.add("on")}});
+ if(user)stop();};
+const stop=()=>{clearInterval(timer);timer=null};
+btns.forEach((b,j)=>b.addEventListener("click",()=>show(j,true)));
+reel.addEventListener("scroll",()=>{const i=Math.round(reel.scrollLeft/reel.clientWidth);if(i!==cur&&!timer){cur=i;btns.forEach((b,j)=>b.classList.toggle("on",j===i))}},{passive:true});
+document.getElementById("project").addEventListener("keydown",e=>{if(e.key==="ArrowRight")show(cur+1,true);if(e.key==="ArrowLeft")show(cur-1,true)});
+if(!reduce&&"IntersectionObserver" in window){const reelObs=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting&&!timer){timer=setInterval(()=>show(cur+1),3600)}else if(!x.isIntersecting){stop()}}),{threshold:.4});reelObs.observe(reel)}
+
+/* experience */
 const jobs=[
  {co:"Citrix",role:"Software Engineer 2",when:"Jul 2022 – present",note:"Software engineering intern, Jan – Jul 2022",tag:"NetScaler Console",pts:[
   "Designed and built scalable backend services and REST APIs in Python, cutting endpoint response times by 30% through optimized request flows and caching.",
@@ -296,11 +344,11 @@ const jobs=[
   "Wrote 200+ JUnit tests, reducing production issues by 25%, and won the Climber Award for best performer."],
   stack:["Java","Spring Boot","MongoDB","Apache Calcite","JUnit"]},
  {co:"EY",role:"Data Analyst",when:"Aug 2018 – Jan 2019",tag:"First role after graduation",pts:[
-  "Started my career in data analysis at EY before moving into software engineering."],
-  stack:[]}
+  "Started my career in data analysis at EY before moving into software engineering."],stack:[]}
 ];
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-document.getElementById("jobs").innerHTML=jobs.map(j=>`<article class="job"><div><h3>${esc(j.co)}</h3><div class="when">${esc(j.role)}<br>${esc(j.when)}${j.note?`<br>${esc(j.note)}`:""}</div><span class="tag">${esc(j.tag)}</span></div><div><ul>${j.pts.map(p=>`<li>${esc(p)}</li>`).join("")}</ul>${j.stack.length?`<div class="stack">${j.stack.map(s=>`<span class="chip">${esc(s)}</span>`).join("")}</div>`:""}</div></article>`).join("");
+document.getElementById("jobs").innerHTML=jobs.map(j=>`<article class="job"><div><h3>${esc(j.co)}</h3><div class="when">${esc(j.role)}<br>${esc(j.when)}${j.note?`<br>${esc(j.note)}`:""}</div><span class="tag">${esc(j.tag)}</span></div><div><ul>${j.pts.map(p=>`<li>${esc(p)}</li>`).join("")}</ul>${j.stack.length?`<div class="chips">${j.stack.map(s=>`<span class="chip">${esc(s)}</span>`).join("")}</div>`:""}</div></article>`).join("");
+
+/* skills */
 const sk=[
  ["Languages",["Python","Java","JavaScript","SQL","Bash"]],
  ["Backend",["REST APIs","Microservices","FastAPI","Flask","Spring Boot","PostgreSQL","MongoDB","Distributed systems"]],
@@ -308,7 +356,6 @@ const sk=[
  ["AI & practice",["LLM integration","Prompt engineering","Structured outputs","Tool calling","ReactJS","Git","Code reviews","Agile/Scrum"]]
 ];
 document.getElementById("sk").innerHTML=sk.map(([h,a])=>`<div><h3>${esc(h)}</h3><p>${a.map(s=>`<span class="chip">${esc(s)}</span>`).join("")}</p></div>`).join("");
-if(matchMedia("(prefers-reduced-motion: reduce)").matches){document.querySelectorAll("animateMotion").forEach(a=>a.remove())}
 }
 </script>
 </body>
