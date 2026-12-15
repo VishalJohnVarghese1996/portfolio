@@ -324,7 +324,7 @@ if(location.hostname.endsWith("github.io")){document.querySelectorAll('a[href$="
 const hops=[
  {x:70,y:360,yr:"2014",t:"B.E. CS",sub:"Model Engineering College",lx:-30,ly:-26,sx:-30,sy:48,info:"<b>Model Engineering College, Kochi · 2014–2018</b>B.E. in Computer Science (CGPA 8.11). College football captain and inter-college winner."},
  {x:200,y:270,yr:"2018",t:"EY",sub:"Data Analyst",lx:-34,ly:48,sx:-34,sy:66,info:"<b>EY · Data Analyst · Aug 2018 – Jan 2019</b>First role after graduation, working with data before moving into software engineering."},
- {x:320,y:210,yr:"2019",t:"Dexlock",sub:"Java backend",lx:-40,ly:-28,sx:-40,sy:-46,info:"<b>Dexlock · Software Engineer · 2019–2020</b>Java backend for a distributed analytics platform handling 100M+ records; cut complex queries from days to under 30 minutes. Climber Award, best performer."},
+ {x:320,y:210,yr:"2019",t:"Dexlock",sub:"Java backend",lx:-40,ly:-28,sx:-40,sy:-46,info:"<b>Dexlock · Software Engineer · 2019–2020</b>Java backend for a distributed analytics platform handling 100M+ records, on MongoDB, PostgreSQL and graph databases (TinkerPop, Gremlin, RDF); cut complex queries from days to under 30 minutes. Climber Award, best performer."},
  {x:440,y:230,yr:"2020",t:"BITS Pilani",sub:"M.E. Computer Science",lx:-44,ly:48,sx:-44,sy:66,info:"<b>BITS Pilani · 2020–2022</b>M.E. in Computer Science (CGPA 8.7), alongside the move into systems and infrastructure work."},
  {x:540,y:100,yr:"2022",t:"Citrix",sub:"NetScaler Console",lx:-48,ly:-30,sx:-48,sy:-12,end:true,big:true,info:"<b>Citrix · Software Engineer 2 · 2022–present</b>Python services, REST APIs and Kubernetes components for NetScaler Console, used by 10,000+ enterprise deployments. 30% faster APIs, and an AI-driven CVE engine that scans images with Mend and uses Claude to fix vulnerable packages, test and raise the pull requests."}
 ];
@@ -372,13 +372,14 @@ const jobs=[
   "Built Kubernetes-based development workflows with Docker Desktop, speeding up feature prototyping by 40%.",
   "Led root cause analysis and debugging of production issues and customer escalations, and resolved 30+ high-severity dependency vulnerabilities.",
   "Worked with networking, security and platform teams on distributed control-plane features, and mentored 3+ junior engineers."],
-  stack:["Python","FastAPI","Flask","REST APIs","Kubernetes","Docker","ReactJS","PostgreSQL","MongoDB"]},
+  stack:["Python","FastAPI","Flask","REST APIs","Kubernetes","Docker","ReactJS","Mend","Claude"]},
  {co:"Dexlock",role:"Software Engineer",when:"Jan 2019 – Jul 2020",tag:"Kochi · Distributed analytics",pts:[
   "Built backend modules for a distributed analytics platform in Java and MongoDB, handling data loads of 100M+ records.",
   "Integrated Apache Calcite for SQL parsing and query planning across heterogeneous data sources.",
+  "Worked with graph databases (Apache TinkerPop, Gremlin, RDF) alongside MongoDB and PostgreSQL on the same platform.",
   "Implemented query optimizations such as filter pushdown and batching, bringing complex queries down from days to under 30 minutes.",
   "Wrote 200+ JUnit tests, reducing production issues by 25%, and won the Climber Award for best performer."],
-  stack:["Java","Spring Boot","MongoDB","Apache Calcite","JUnit"]},
+  stack:["Java","Spring Boot","MongoDB","PostgreSQL","Apache TinkerPop","Gremlin","RDF","Apache Calcite","JUnit"]},
  {co:"EY",role:"Data Analyst",when:"Aug 2018 – Jan 2019",tag:"First role after graduation",pts:[
   "Started my career in data analysis at EY before moving into software engineering."],stack:[]}
 ];
@@ -387,7 +388,7 @@ document.getElementById("jobs").innerHTML=jobs.map(j=>`<article class="job"><div
 /* skills */
 const sk=[
  ["Languages",["Python","Java","JavaScript","SQL","Bash"]],
- ["Backend",["REST APIs","Microservices","FastAPI","Flask","Spring Boot","PostgreSQL","MongoDB","Distributed systems"]],
+ ["Backend & data",["REST APIs","Microservices","FastAPI","Flask","Spring Boot","Distributed systems","PostgreSQL","MongoDB","Graph databases: TinkerPop, Gremlin, RDF"]],
  ["Infrastructure",["Kubernetes","Docker","Linux","Networking: HTTP, TCP/IP, TLS, DNS, load balancing"]],
  ["AI & practice",["LLM integration","Prompt engineering","Structured outputs","Tool calling","ReactJS","Git","Code reviews","Agile/Scrum"]]
 ];
