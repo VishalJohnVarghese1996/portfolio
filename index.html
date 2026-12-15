@@ -121,7 +121,7 @@ nav .links a:hover{opacity:1;text-decoration:underline}
     <div><b data-n="10000" data-f="+">10,000+</b><span>enterprise deployments run the NetScaler Console platform I build on</span></div>
     <div><b data-n="30" data-f="%">30%</b><span>faster API response times from optimized request flows and caching</span></div>
     <div><b>&lt;30 min</b><span>for analytical queries that used to take days, after query-engine work at Dexlock</span></div>
-    <div><b data-n="30" data-f="+">30+</b><span>high-severity dependency vulnerabilities resolved</span></div>
+    <div><b data-n="30" data-f="+">30+</b><span>high-severity dependency vulnerabilities resolved, backed by an AI-driven CVE engine I built</span></div>
   </div>
 </section>
 
@@ -293,7 +293,7 @@ const hops=[
  {x:200,y:270,yr:"2018",t:"EY",sub:"Data Analyst",lx:-34,ly:48,sx:-34,sy:66,info:"<b>EY · Data Analyst · Aug 2018 – Jan 2019</b>First role after graduation, working with data before moving into software engineering."},
  {x:320,y:210,yr:"2019",t:"Dexlock",sub:"Java backend",lx:-40,ly:-28,sx:-40,sy:-46,info:"<b>Dexlock · Software Engineer · 2019–2020</b>Java backend for a distributed analytics platform handling 100M+ records; cut complex queries from days to under 30 minutes. Climber Award, best performer."},
  {x:440,y:230,yr:"2020",t:"BITS Pilani",sub:"M.E. Computer Science",lx:-44,ly:48,sx:-44,sy:66,info:"<b>BITS Pilani · 2020–2022</b>M.E. in Computer Science (CGPA 8.7), alongside the move into systems and infrastructure work."},
- {x:540,y:100,yr:"2022",t:"Citrix",sub:"NetScaler Console",lx:-48,ly:-30,sx:-48,sy:-12,end:true,big:true,info:"<b>Citrix · Software Engineer 2 · 2022–present</b>Python services, REST APIs and Kubernetes components for NetScaler Console, used by 10,000+ enterprise deployments. 30% faster APIs; 30+ high-severity vulnerabilities fixed."}
+ {x:540,y:100,yr:"2022",t:"Citrix",sub:"NetScaler Console",lx:-48,ly:-30,sx:-48,sy:-12,end:true,big:true,info:"<b>Citrix · Software Engineer 2 · 2022–present</b>Python services, REST APIs and Kubernetes components for NetScaler Console, used by 10,000+ enterprise deployments. 30% faster APIs, and an AI-driven CVE engine that scans images with Mend and uses Claude to fix vulnerable packages, test and raise the pull requests."}
 ];
 const g=document.getElementById("hops"), info=document.getElementById("hopinfo");
 g.innerHTML=hops.map((h,i)=>{const w=h.big?68:52,ht=h.big?38:30,a=h.end?' text-anchor="end"':'';
@@ -334,9 +334,10 @@ const jobs=[
  {co:"Citrix",role:"Software Engineer 2",when:"Jul 2022 – present",note:"Software engineering intern, Jan – Jul 2022",tag:"NetScaler Console",pts:[
   "Designed and built scalable backend services and REST APIs in Python, cutting endpoint response times by 30% through optimized request flows and caching.",
   "Developed infrastructure components for the NetScaler Console platform, which supports 10,000+ active enterprise deployments worldwide.",
+  "Owned third-party Python CVE handling for NetScaler Console: built an AI-driven remediation engine that scans product images with Mend for vulnerable packages, shows findings on a dashboard hosted on an internal lab server, and uses Claude to automate the fix, the testing and the pull request.",
   "Deployed and validated the NetScaler agent in Kubernetes, enabling secure control-plane communication for containerized workloads.",
   "Built Kubernetes-based development workflows with Docker Desktop, speeding up feature prototyping by 40%.",
-  "Led root cause analysis and debugging of production issues and customer escalations; resolved 30+ high-severity dependency vulnerabilities.",
+  "Led root cause analysis and debugging of production issues and customer escalations, and resolved 30+ high-severity dependency vulnerabilities.",
   "Worked with networking, security and platform teams on distributed control-plane features, and mentored 3+ junior engineers."],
   stack:["Python","FastAPI","Flask","REST APIs","Kubernetes","Docker","ReactJS","PostgreSQL","MongoDB"]},
  {co:"Dexlock",role:"Software Engineer",when:"Jan 2019 – Jul 2020",tag:"Kochi · Distributed analytics",pts:[
