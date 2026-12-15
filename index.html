@@ -84,7 +84,7 @@ nav .links a:hover{opacity:1;text-decoration:underline}
       <p>Five-plus years building Python services, REST APIs and Kubernetes workloads, most recently on Citrix NetScaler Console. Lately I've been building AI tools that troubleshoot networks the way engineers do.</p>
       <div class="cta">
         <a class="btn main" href="#project">Watch my AI copilot</a>
-        <a class="btn" href="https://vishaljohnvarghese1996.github.io/portfolio/Vishal_John_Varghese_Resume.pdf" target="_blank" rel="noopener">View resume (PDF)</a>
+        <a class="btn" href="https://vishaljohnvarghese1996.github.io/portfolio/Vishal_John_Varghese_Resume.pdf" target="_blank" rel="noopener">Download resume</a>
         <a class="btn" href="https://www.linkedin.com/in/vishaljohnvarghese">LinkedIn</a>
         <a class="btn" href="https://github.com/VishalJohnVarghese1996">GitHub</a>
       </div>
@@ -269,7 +269,7 @@ footer .cta .main{background:#fff;color:var(--cob);border-color:#fff}
     <div>
       <h2>Let's build something reliable</h2>
       <p>I'm looking for backend and platform engineering roles in Bengaluru, on APIs, distributed systems or AI-powered products. Email or LinkedIn is the quickest way to reach me.</p>
-      <div class="cta"><a class="btn main" href="https://vishaljohnvarghese1996.github.io/portfolio/Vishal_John_Varghese_Resume.pdf" target="_blank" rel="noopener">View resume (PDF)</a></div>
+      <div class="cta"><a class="btn main" href="https://vishaljohnvarghese1996.github.io/portfolio/Vishal_John_Varghese_Resume.pdf" target="_blank" rel="noopener">Download resume</a></div>
     </div>
     <div class="ct">
       <a href="mailto:vishaljohnvarghese.mec@gmail.com">Email <span>vishaljohnvarghese.mec@gmail.com</span></a>
@@ -285,6 +285,8 @@ footer .cta .main{background:#fff;color:var(--cob);border-color:#fff}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+/* resume download on the public site */
+if(location.hostname.endsWith("github.io")){document.querySelectorAll('a[href$="Vishal_John_Varghese_Resume.pdf"]').forEach(a=>{a.setAttribute("href","Vishal_John_Varghese_Resume.pdf");a.setAttribute("download","Vishal_John_Varghese_Resume.pdf");a.removeAttribute("target")})}
 /* career hops */
 const hops=[
  {x:70,y:360,yr:"2014",t:"B.E. CS",sub:"Model Engineering College",lx:-30,ly:-26,sx:-30,sy:48,info:"<b>Model Engineering College, Kochi · 2014–2018</b>B.E. in Computer Science (CGPA 8.11). College football captain and inter-college winner."},
